@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>COCKTAIL BAR</title>
+    <meta name="description" content="Private Party Edition" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#0c0a0a" />
+    <script>
+      try {
+        if (localStorage.getItem('bar.theme') === 'light') {
+          document.documentElement.dataset.theme = 'light'
+          document.querySelector('meta[name=theme-color]').content = '#f5f1e8'
+        }
+      } catch {}
+    </script>
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Cocktail Bar" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-BmAOVDux.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BZeSJUQ1.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="splash" class="splash" aria-hidden="true">
+      <svg class="sp-glass" viewBox="56 40 400 350" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <defs>
+          <clipPath id="sp-bowl"><path d="M145 160h222L256 278z" /></clipPath>
+          <linearGradient id="sp-drink" x1="0" y1="194" x2="0" y2="284" gradientUnits="userSpaceOnUse"><stop stop-color="#e9c983" /><stop offset="1" stop-color="#9a7331" /></linearGradient>
+        </defs>
+        <path class="sp-stream" pathLength="1" d="M256 30V270" />
+        <g clip-path="url(#sp-bowl)"><rect class="sp-liquid" x="136" y="194" width="240" height="96" fill="url(#sp-drink)" /><circle class="sp-bubble" cx="248" cy="262" r="4" style="--n:0"/><circle class="sp-bubble" cx="264" cy="250" r="3" style="--n:1"/><circle class="sp-bubble" cx="238" cy="240" r="3" style="--n:2"/><circle class="sp-bubble" cx="272" cy="236" r="4" style="--n:3"/><circle class="sp-bubble" cx="254" cy="232" r="3" style="--n:4"/></g>
+        <path class="sp-line" pathLength="1" d="M204 372h104M256 372V284L136 156h240L256 284" />
+        <g class="sp-olive"><path d="M286 210l50-86" /><circle cx="286" cy="212" r="17" /></g>
+        <g><path class="sp-ray" pathLength="1" d="M286 100V72"/><path class="sp-ray" pathLength="1" d="M232 116l-16-22"/><path class="sp-ray" pathLength="1" d="M390 112l20-18"/><path class="sp-ray" pathLength="1" d="M412 156h26"/><path class="sp-ray" pathLength="1" d="M100 156H74"/></g>
+      </svg>
+      <p class="sp-title"><i style="--n:0">C</i><i style="--n:1">O</i><i style="--n:2">C</i><i style="--n:3">K</i><i style="--n:4">T</i><i style="--n:5">A</i><i style="--n:6">I</i><i style="--n:7">L</i><i>&nbsp;</i><i style="--n:9">B</i><i style="--n:10">A</i><i style="--n:11">R</i></p>
+      <p class="sp-sub">PRIVATE PARTY EDITION</p>
+    </div>
+    <script>
+      // Ждём, пока iPhone закончит раскрывать приложение, иначе начало заставки пропадёт.
+      requestAnimationFrame(() => setTimeout(() => { document.getElementById('splash')?.setAttribute('data-on', '') }, 400))
+    </script>
+  </body>
+</html>
